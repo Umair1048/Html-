@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Sample Web Page</title>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My HTML5 Page</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>My Favorite Fruits</h2>
+            <ul>
+                <li>Apple</li>
+                <li>Mango</li>
+                <li>Banana</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Some Images</h2>
+            <img src="https://via.placeholder.com/150" alt="Image 1">
+            <img src="https://via.placeholder.com/150" alt="Image 2">
+            <img src="https://via.placeholder.com/150" alt="Image 3">
+        </section>
+
+        <section>
+            <h2>Useful Resource</h2>
+            <p>Learn more about HTML5 on the 
+               <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+                   MDN Web Docs
+               </a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Web Page</p>
+    </footer>
+
+</body>
+</html>
